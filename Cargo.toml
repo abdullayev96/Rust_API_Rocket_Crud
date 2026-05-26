@@ -1,0 +1,13 @@
+[package]
+name = "rocket_api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rocket = { version = "0.5.1", features = ["json"] }
+# Versiyani Cargo so'ragan "0.1.0-rc.4" ga o'zgartiramiz:
+rocket_dyn_templates = { version = "0.1.0-rc.4", features = ["tera"] } 
+serde = { version = "1.0", features = ["derive"] }
+sea-orm = { version = "1.1.0", features = [ "sqlx-sqlite", "runtime-tokio-native-tls", "macros" ] }
+chrono = { version = "0.4", features = ["serde"] }
+
