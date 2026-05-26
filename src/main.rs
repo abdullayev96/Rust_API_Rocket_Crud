@@ -94,7 +94,8 @@ async fn get_all_posts(db: &rocket::State<DatabaseConnection>) -> Result<Json<Ve
 // =========================================================================
 #[launch]
 async fn rocket() -> _ {
-    let db_url = "sqlite::memory:";
+    //let db_url = "sqlite::memory:";     //  bu bilan malumotlar vaqtincha saqlanib turadi 
+    let db_url = "sqlite://blog.db?mode=rwc";
     let db = Database::connect(db_url).await.expect("Baza ulanmadi");
 
     // Jadval yaratish

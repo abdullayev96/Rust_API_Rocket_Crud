@@ -7,7 +7,7 @@
 </head>
 <body class="bg-light">
     <div class="container mt-5">
-        <h2 class="mb-4 text-center text-primary">Rust Blog Admin Panel (Django-style)</h2>
+        <h2 class="mb-4 text-center text-primary">Rust Blog Admin Panel</h2>
         
         <div class="row">
             <div class="col-md-5">
